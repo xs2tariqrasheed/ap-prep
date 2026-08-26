@@ -1,0 +1,23 @@
+{
+  "name": "ap-prep",
+  "version": "1.0.0",
+  "description": "Exams prep for university level courses  (Under-grad)  Programming Fundamentals, Object Oriented Programming, Data Structures, Algorithm Analysis and Design ",
+  "keywords": [
+    "terminal",
+    "based",
+    "app",
+    "for",
+    "multiple",
+    "choice",
+    "type",
+    "mock",
+    "exams"
+  ],
+  "license": "ISC",
+  "author": "Tariq Rasheed",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
